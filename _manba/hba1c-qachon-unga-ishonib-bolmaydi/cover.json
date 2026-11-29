@@ -1,0 +1,26 @@
+{
+ "kicker": "Tahlil o‘qish · Endokrinologiya",
+ "h1": "HbA1c:<br>qachon unga<br><em>ishonib bo‘lmaydi?</em>",
+ "sub": "Raqam eritrotsit qancha yashashiga ham bog‘liq.",
+ "points": [
+  [
+   "drop",
+   "Qachon sun’iy yuqori?"
+  ],
+  [
+   "alert",
+   "Qachon sun’iy past?"
+  ],
+  [
+   "kidney",
+   "Buyrak kasalligida-chi?"
+  ],
+  [
+   "check",
+   "Unda nimaga tayanamiz?"
+  ]
+ ],
+ "card": "<div class=\"ch\"><span class=\"lbl\">TAHLIL</span><span class=\"pill\">4 qadam</span></div><h3>HbA1c ni nima siljitadi?<small>ADA 2026 · KDIGO 2022</small></h3><div class=\"rows\"><div class=\"row\"><span>Temir tanqisligi</span><span>↑ sun’iy yuqori</span></div><div class=\"row\"><span>Gemoliz, qon yo‘qotish</span><span>↓ sun’iy past</span></div><div class=\"row\"><span>Homiladorlik</span><span>↓ biroz past</span></div><div class=\"row\"><span>O‘roqsimon hujayra belgisi</span><span>≈ −0,3%</span></div><div class=\"row\"><span>eGFR &lt;30, dializ</span><span>ishonchsiz</span></div><div class=\"row\"><span>Nomuvofiqlikda</span><span class=\"ok\">plazma glyukozasi</span></div></div><div class=\"quote\">«Endi umrbod dori ichamanmi?»</div><div class=\"ask\">Siz nima deysiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+ "css16": "h1{font-size:72px}",
+ "css45": "h1{font-size:92px}"
+}
