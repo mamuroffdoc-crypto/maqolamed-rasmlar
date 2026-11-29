@@ -1,0 +1,26 @@
+{
+ "kicker": "Klinik savol · Pediatriya",
+ "h1": "Tish chiqqanda<br>isitma<br><em>bo‘ladimi?</em>",
+ "sub": "«Tish chiqyapti» degan gap tashxis bo‘la olmaydi.",
+ "points": [
+  [
+   "q",
+   "Tish isitma beradimi?"
+  ],
+  [
+   "therm",
+   "Qaysi harorat chegarasi?"
+  ],
+  [
+   "search",
+   "Isitma qayerdan keladi?"
+  ],
+  [
+   "alert",
+   "Tish gellari xavfsizmi?"
+  ]
+ ],
+ "card": "<div class=\"ch\"><span class=\"lbl\">DALIL</span><span class=\"pill\">Meta-tahlil</span></div><h3>Tish chiqishi nima beradi?<small>Massignan 2016 · 16 tadqiqot</small></h3><div class=\"rows\"><div class=\"row\"><span>Milk qichishi</span><span>86,8%</span></div><div class=\"row\"><span>Bezovtalik</span><span>68,2%</span></div><div class=\"row\"><span>So‘lak oqishi</span><span>55,7%</span></div><div class=\"row\"><span>Harorat</span><span>biroz ko‘tariladi</span></div><div class=\"row\"><span>&gt;38,9°C isitma</span><span class=\"ok\">bog‘liq emas</span></div><div class=\"row\"><span>Anestetikli gel</span><span>tavsiya etilmaydi</span></div></div><div class=\"quote\">«Tish chiqyapti, isitma shundan».</div><div class=\"ask\">Javob maqolada<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+ "css16": "h1{font-size:76px}",
+ "css45": "h1{font-size:96px}"
+}

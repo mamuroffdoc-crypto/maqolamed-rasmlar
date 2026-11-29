@@ -31,33 +31,23 @@ td.warn{background:var(--redbg)}
 .note b{color:var(--deep)}
 .src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
 .arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
-</style></head><body><style>:root{--H:860px}
-.wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:26px}
-h2.s{font-size:13px;letter-spacing:.14em;color:var(--muted);margin:0 0 10px;font-weight:700}
-.band{display:flex;gap:16px;align-items:stretch;margin-bottom:10px}
-.t{width:150px;border-radius:12px;display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:30px;color:#fff}
-.g{background:var(--green)} .a{background:var(--amber)} .r{background:var(--red)}
-.band .node{flex:1}
-.sym{display:grid;grid-template-columns:1fr auto;gap:6px 14px;font-size:16px;background:#fff;border-radius:14px;padding:14px 18px}
-.sym b{color:var(--deep);font-variant-numeric:tabular-nums}
-.age{margin-top:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.two ul{margin:6px 0 0 18px;font-size:15.5px;line-height:1.45}
+</style></head><body><style>:root{--H:640px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.bar{display:flex;align-items:center;gap:12px;margin:9px 0;font-size:16px}
+.bar span:first-child{width:170px;font-weight:600}
+.bar i{display:block;height:22px;border-radius:6px;background:var(--green)}
+.bar b{font-size:16px}
+.node ul{margin:6px 0 0 18px} .node li{margin:5px 0}
 </style>
-<div class="fig"><div class="top"><h1>Tish chiqishi va harorat:<br><em>chegara qayerda?</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
-<div class="wrap"><div>
-<h2 class="s">HARORAT VA TISH CHIQISHI</h2>
-<div class="band"><div class="t g">&lt; 38,3°</div><div class="node n-white"><b>Tish bilan birga kelishi mumkin</b>Yengil ko‘tarilish; isitma darajasiga yetmaydi [1, 3]</div></div>
-<div class="band"><div class="t a">38,3–38,9°</div><div class="node n-amb"><b>Tish davrida kuzatilgan</b>Bog‘liqlik yengil va kuzatuv ma’lumotiga asoslangan [1]</div></div>
-<div class="band"><div class="t r">≥ 38,9°</div><div class="node n-red"><b>Tish bilan bog‘liq emas</b>Boshqa sabab qidiriladi: otit, siydik yo‘li infeksiyasi, pnevmoniya, meningit [1]</div></div>
-<div class="node n-deep age"><b>Yosh bo‘yicha xavf (NICE NG143) [4]</b>3 oygacha, ≥ 38°C — yuqori xavf (qizil)<br>3–6 oy, ≥ 39°C — o‘rtacha xavf (sariq)</div>
-</div><div>
-<h2 class="s">TISH DAVRINING ODATIY BELGILARI [3]</h2>
-<div class="sym"><span>Milk qichishi va qizarishi</span><b>86,81%</b><span>Bezovtalik, injiqlik</span><b>68,19%</b><span>So‘lak oqishi</span><b>55,72%</b><span>Harorat</span><b>biroz ko‘tarilishi mumkin</b></div>
-<div class="node n-white" style="margin-top:16px"><b>Kuzatuv tadqiqotlari</b>Macknin: 475 ta tish chiqishi [1]; Wake: tish kunlarida harorat farqi yo‘q [2]; meta-tahlil: 16 tadqiqot, 3 506 bola [3]</div>
-</div></div>
-<div class="two">
-<div class="node n-red"><b>Ishlatmang [5]</b><ul><li>Benzokainli va boshqa og‘riqsizlantiruvchi tish gellari (methemoglobinemiya)</li><li>Gomeopatik tish tabletkalari</li><li>Kahrabo marjon va bilaguzuklar (bo‘g‘ilish)</li></ul></div>
-<div class="node n-white"><b>Xavfsiz yo‘l [5]</b><ul><li>Milkni toza barmoq bilan uqalash</li><li>Qattiq rezina tishlagich (suyuqliksiz)</li><li>Tishlagich muzlatilmaydi</li></ul></div>
+<div class="fig"><div class="top"><h1>Tish chiqishi va isitma:<br><em>nima bog‘liq, nima bog‘liq emas</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<div class="grid2">
+<div class="node n-white"><b>Tish chiqishida uchraydigan belgilar [1]</b><span class="muted">16 tadqiqot meta-tahlili, umumiy tarqalish</span>
+<div class="bar"><span>Milk qichishi</span><i style="width:261px"></i><b>86,8%</b></div>
+<div class="bar"><span>Bezovtalik</span><i style="width:205px"></i><b>68,2%</b></div>
+<div class="bar"><span>So‘lak oqishi</span><i style="width:167px"></i><b>55,7%</b></div>
+<div class="bar"><span>Harorat</span><b style="color:var(--emerald)">biroz ko‘tariladi, isitma emas</b></div></div>
+<div class="node n-red"><b>Tish chiqishiga bog‘liq emas [2]</b><ul><li>Harorat 38,9°C dan yuqori</li><li>Infeksiya belgilari, diareya, yo‘tal</li><li>«Tish» deb yotqizilgan 50 boladan 48 tasida boshqa sabab topilgan, birida meningit [3]</li></ul></div>
+<div class="node n-amb"><b>NICE: harorat yoshga qarab [4]</b><ul><li>3 oygacha, ≥38°C: yuqori xavf (qizil)</li><li>3–6 oy, ≥39°C: oraliq xavf (sariq)</li><li>Isitma ≥5 kun: oraliq xavf, Kawasaki kasalligini o‘ylang</li></ul></div>
+<div class="node n-deep"><b>Gel va «tish dori»lari [5]</b><ul><li>FDA: tish og‘rig‘ida benzokain va boshqa mahalliy anestetiklarni ishlatmang</li><li>Benzokain: metgemoglobinemiya xavfi</li><li>2 yoshgacha bolalar uchun benzokainli preparatlar sotuvini to‘xtatish so‘ralgan (2018)</li></ul></div>
 </div>
-<div class="src">Raqamlar maqoladagi manbalar ro‘yxatiga ishora qiladi.</div></div></body></html>
+</div></body></html>
