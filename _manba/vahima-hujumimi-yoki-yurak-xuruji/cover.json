@@ -1,0 +1,26 @@
+{
+ "kicker": "Farqlash · Psixiatriya",
+ "h1": "Vahima hujumimi<br>yoki<br><em>yurak xuruji?</em>",
+ "sub": "«Asab» tashxisi tekshiruvdan keyin qo‘yiladi.",
+ "points": [
+  [
+   "q",
+   "Belgilar bilan ajratib bo‘ladimi?"
+  ],
+  [
+   "heart",
+   "Qaysi tahlil hal qiladi?"
+  ],
+  [
+   "alert",
+   "Qizil bayroqlar qaysilar?"
+  ],
+  [
+   "pill",
+   "Relanium yordam beradimi?"
+  ]
+ ],
+ "card": "<div class=\"ch\"><span class=\"lbl\">FARQLASH</span><span class=\"pill\">Ko‘krak og‘rig‘i</span></div><h3>Vahima yoki O‘KS?<small>ESC 2023 · AHA/ACC 2021 · NICE CG113</small></h3><div class=\"rows\"><div class=\"row\"><span>Belgilar</span><span>bir-biriga o‘xshaydi</span></div><div class=\"row\"><span>EKG</span><span>10 daqiqa ichida</span></div><div class=\"row\"><span>hs-troponin 0/1 soat</span><span class=\"ok\">hal qiluvchi</span></div><div class=\"row\"><span>HEART 0–3</span><span>MACE 1,7%</span></div><div class=\"row\"><span>Vahima + KYuK</span><span>birga uchraydi</span></div><div class=\"row\"><span>Benzodiazepin</span><span>tavsiya etilmaydi</span></div></div><div class=\"quote\">«Yana asabi-da, relanium qilaylikmi?»</div><div class=\"ask\">Siz nima qilardingiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+ "css16": "h1{font-size:70px}",
+ "css45": "h1{font-size:92px}"
+}

@@ -31,32 +31,23 @@ td.warn{background:var(--redbg)}
 .note b{color:var(--deep)}
 .src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
 .arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
-</style></head><body><style>:root{--H:810px}
-td{padding:10px 16px;font-size:15px} td:first-child{width:190px}
-th.p{color:#2F4E73} th.a{color:var(--red)}
-td.p{background:#EEF3F9} td.a{background:var(--redbg)}
-.flags{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.fl{background:#fff;border:1.5px solid #E8C3BA;border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.35}
-.fl b{color:var(--red)}
-h2.s{font-size:13px;letter-spacing:.14em;color:var(--red);margin-top:12px}
+</style></head><body><style>:root{--H:740px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.col{display:flex;flex-direction:column;gap:12px}
+.q{font-size:13px;letter-spacing:.14em;font-weight:700;color:var(--muted);text-transform:uppercase}
+.res{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.node ul{margin:6px 0 0 18px} .node li{margin:3px 0}
+.big{font-size:26px;font-weight:800;display:block;margin:2px 0}
 </style>
-<div class="fig"><div class="top"><h1>Vahima hujumimi<br><em>yoki o‘tkir koronar sindrom?</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
-<table><tr><th>Belgi</th><th class="p">Vahima hujumi</th><th class="a">O‘tkir koronar sindrom</th></tr>
-<tr><td>Boshlanishi</td><td class="p">To‘satdan; bir necha daqiqada cho‘qqiga chiqadi [1]</td><td class="a">To‘satdan yoki asta-sekin; to‘lqinsimon bo‘lishi mumkin</td></tr>
-<tr><td>Belgilar</td><td class="p">13 belgidan ≥4: yurak urishi, havo yetishmasligi, ko‘krak og‘rig‘i, uvishish, o‘lim qo‘rquvi [1]</td><td class="a">Siqilish, ikkala qo‘lga tarqalish (LR+ 2,6) [2]; ayollarda ko‘ngil aynishi, hansirash [3]</td></tr>
-<tr><td>Ustma-ust tushish</td><td colspan="2" style="background:#F1EEE6">Ko‘krak og‘rig‘i, hansirash, terlash va qo‘rquv — ikkalasida ham. Anamnez, ko‘rik va EKG yolg‘iz o‘zi O‘KS ni inkor qilmaydi [2]</td></tr>
-<tr><td>EKG</td><td class="p">Ko‘pincha sinus taxikardiyasi</td><td class="a">ST depressiyasi LR+ 5,3 [2]; erta bosqichda normal bo‘lishi mumkin</td></tr>
-<tr><td>Troponin</td><td class="p">Algoritm bo‘yicha manfiy</td><td class="a">Oshishi/dinamikasi; yuqori sezgir troponin afzal [3]</td></tr>
-<tr><td>HEART shkalasi</td><td class="p">0–3: 6 haftada hodisa 1,7% [7]; LR− 0,20 [2]</td><td class="a">7–10: hodisa 50,1% [7]; LR+ 13 [2]</td></tr>
-<tr><td>Birga kelishi</td><td colspan="2" style="background:#F1EEE6">Shoshilinch bo‘limdagi vahima buzilishi bo‘lgan bemorlarning 44% ida yurak ishemik kasalligi bo‘lgan [4]; vahima buzilishi YuIK xavfi bilan bog‘liq: HR 1,47 (kuzatuv) [5]</td></tr>
-</table>
-<h2 class="s">QIZIL BAYROQLAR — «ASAB» DEYISHDAN OLDIN</h2>
-<div class="flags">
-<div class="fl"><b>Zo‘riqishda og‘riq</b> yoki ikkala qo‘lga tarqalish [2, 3]</div>
-<div class="fl"><b>EKGda ishemiya</b> yoki troponin oshishi [2, 3]</div>
-<div class="fl"><b>Ma’lum YuIK</b>, periferik arteriyalar kasalligi, musbat yuklama testi [2]</div>
-<div class="fl"><b>Xavf omillari:</b> chekish, erta oilaviy YuIK, diabet</div>
-<div class="fl"><b>Hushdan ketish</b>, gipotenziya, aritmiya, yurak yetishmovchiligi</div>
-<div class="fl"><b>Boshqa sabablar:</b> TELA, aorta qatlamlanishi, pnevmotoraks, tireotoksikoz</div>
+<div class="fig"><div class="top"><h1>Ko‘krak og‘rig‘i va vahima belgilari:<br><em>«asab» deyishdan oldin 4 qadam</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<div class="steps">
+<div class="col"><span class="q">1-qadam</span><div class="node n-white"><b>EKG 10 daqiqa ichida</b>Har qanday sharoitda, birinchi tibbiy aloqadan keyin [3, 6]</div><div class="node n-red"><b>ST/T o‘zgarishi</b>O‘KS yo‘lagi, vahima haqida gap yo‘q</div></div>
+<div class="col"><span class="q">2-qadam</span><div class="node n-white"><b>hs-troponin 0/1 soat</b>Kelganda darhol, natija 60 daqiqada; ESC algoritmi (I, B) [6]</div><div class="node n-amb"><b>Noaniq zona</b>3 soatdan keyin qo‘shimcha o‘lchov</div></div>
+<div class="col"><span class="q">3-qadam</span><div class="node n-white"><b>HEART shkalasi</b>6 haftada jiddiy hodisa (MACE) [7]</div><div class="node n-white"><span class="big" style="color:var(--emerald)">0–3: 1,7%</span><span class="big" style="color:#8A5A14">4–6: 16,6%</span><span class="big" style="color:var(--red)">7–10: 50,1%</span></div></div>
+<div class="col"><span class="q">4-qadam</span><div class="node n-dark"><b>Hammasi manfiy</b>Endi vahima buzilishini baholaymiz: DSM-5 mezonlari [1]</div><div class="node n-deep"><b>Davo [8]</b>KBT va SSRI. Benzodiazepin tavsiya etilmaydi</div></div>
 </div>
-<div class="src">O‘KS — o‘tkir koronar sindrom; YuIK — yurak ishemik kasalligi; TELA — o‘pka arteriyasi tromboemboliyasi. Raqamlar maqoladagi manbalar ro‘yxatiga ishora qiladi.</div></div></body></html>
+<div class="res">
+<div class="node n-red"><b>Qizil bayroqlar (ekspert fikri)</b><ul><li>Zo‘riqishda paydo bo‘lgan yoki to‘xtamayotgan og‘riq</li><li>Gipotenziya, sinkop, SpO2 pasayishi</li><li>Xavf omillari: diabet, chekish, erta KYuK oilada</li><li>Avvalgi xurujlardan farqli, birinchi marta yoki yangi xarakterli og‘riq</li></ul></div>
+<div class="node n-amb"><b>Vahima koronar kasallikni istisno qilmaydi</b><ul><li>Ko‘krak og‘rig‘i bilan kelganlarning 25% ida vahima buzilishi; ularning 44% ida KYuK anamnezi bor [4]</li><li>Yosh ayollarda MI belgilarini shifokor 53% holatda yurakka bog‘lamagan [2]</li></ul></div>
+</div>
+</div></body></html>
