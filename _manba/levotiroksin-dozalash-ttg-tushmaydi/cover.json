@@ -1,0 +1,53 @@
+{
+ "kicker": "Dori fokusda · Endokrinologiya",
+ "h1": "Levotiroksin:<br>doza oshadi,<br><em>TTG nega tushmaydi?</em>",
+ "sub": "Avval ichish tartibini so‘rang, keyin dozani o‘zgartiring.",
+ "lbl": "DORI KARTOCHKASI",
+ "pill": "T4 gormoni",
+ "h3": "Levotiroksin",
+ "small": "Doza TTG bo‘yicha titrlanadi",
+ "rows": [
+  [
+   "To‘liq doza",
+   "1,6 mkg/kg/kun"
+  ],
+  [
+   "Keksa / yurak kasalligi",
+   "25–50 mkg dan"
+  ],
+  [
+   "Ichish",
+   "nonushtadan 60 daq oldin"
+  ],
+  [
+   "TTG nazorati",
+   "4–6 haftada"
+  ],
+  [
+   "Kalsiy, temir",
+   "alohida ichiladi"
+  ]
+ ],
+ "quote": "«Yana oshiramizmi?»",
+ "ask": "Siz nima qilardingiz?",
+ "points": [
+  [
+   "q",
+   "Subklinikda davolash kerakmi?"
+  ],
+  [
+   "pill",
+   "Boshlang‘ich doza qancha?"
+  ],
+  [
+   "clock",
+   "Ertalabmi yoki kechqurun?"
+  ],
+  [
+   "search",
+   "TTG tushmasa, nimani so‘raymiz?"
+  ]
+ ],
+ "css16": "h1{font-size:66px}",
+ "css45": "h1{font-size:90px}"
+}
