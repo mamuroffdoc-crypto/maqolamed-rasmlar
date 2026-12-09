@@ -1,0 +1,58 @@
+{
+ "kicker": "Tavsiyanoma · Nefrologiya",
+ "h1": "ESC 2026:<br>yurak va buyrak,<br><em>nima yangi?</em>",
+ "sub": "Har bir yurak bemorida eGFR va UACR.",
+ "lbl": "NIMA O‘ZGARDI",
+ "pill": "ESC 2026",
+ "h3": "KYK va SBK",
+ "small": "Avval → hozir",
+ "rows": [
+  [
+   "SBK skriningi",
+   "eGFR + UACR (I, C)",
+   "ok"
+  ],
+  [
+   "SGLT2 ingibitori",
+   "eGFR ≥20 (I, A)",
+   "ok"
+  ],
+  [
+   "Finerenon",
+   "2A → I, A",
+   "ok"
+  ],
+  [
+   "Semaglutid",
+   "1B → I, A",
+   "ok"
+  ],
+  [
+   "Sistolik AQB",
+   "120–129 (I, A)",
+   "ok"
+  ]
+ ],
+ "quote": "«Buyragi uchun sistema qilamiz»",
+ "ask": "Siz nima deysiz?",
+ "points": [
+  [
+   "search",
+   "Kimda SBK qidiramiz?"
+  ],
+  [
+   "pill",
+   "SGLT2 qaysi eGFRdan?"
+  ],
+  [
+   "q",
+   "Finerenon kimga kerak?"
+  ],
+  [
+   "alert",
+   "DOAC qaysi eGFRda afzal?"
+  ]
+ ],
+ "css16": "h1{font-size:72px}",
+ "css45": "h1{font-size:98px}"
+}

@@ -31,23 +31,9 @@ td.warn{background:var(--redbg)}
 .note b{color:var(--deep)}
 .src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
 .arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
-</style></head><body><style>:root{--H:770px}
-td{font-size:14.5px;padding:10px 16px}
-td.cls{white-space:nowrap;font-weight:700;color:var(--emerald);background:var(--tint);text-align:center}
-td.cls.r{color:var(--red);background:var(--redbg)}
-.foot{margin-top:6px;font-size:13.5px;color:var(--muted)}
-</style>
-<div class="fig"><div class="top"><h1>ESC 2026: SBK va yurak-qon tomir xavfida<br><em>nima o‘zgardi</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
-<table><tr><th>Mavzu</th><th>Avval</th><th>Hozir — ESC 2026</th><th>Sinf</th></tr>
-<tr><td>Skrining</td><td class="same">Ko‘pincha faqat kreatinin (amaliyot)</td><td class="new">YQTK bor har bir bemorda eGFR va uACR; surunkalikni 3 oy oralig‘ida 2 marta tasdiqlash [1]</td><td class="cls">I C</td></tr>
-<tr><td>uACR &gt;30 mg/mmol, eGFR ≥60</td><td class="same">Yuqori xavf (ESC 2021) [2]</td><td class="new">Nisbatan juda yuqori YQTK xavfi [1]</td><td class="cls">I B</td></tr>
-<tr><td>Xavf shkalalari</td><td class="same">SCORE2 (ESC 2021) [2]</td><td class="new">eGFR va albuminuriyani hisobga oluvchi: SCORE2 + SBK qo‘shimchasi, SCORE2-Diabetes, SMART2 [1]</td><td class="cls">I B</td></tr>
-<tr><td>SGLT2 ingibitori</td><td class="same">—</td><td class="new">2-tip QD + SBK, eGFR ≥20; diabetsiz: eGFR ≥20 va uACR ≥20 mg/mmol [1]</td><td class="cls">I A</td></tr>
-<tr><td>Finerenon</td><td class="same">—</td><td class="new">2-tip QD + SBK, eGFR ≥25, uACR ≥3 mg/mmol [1]</td><td class="cls">I A</td></tr>
-<tr><td>Semaglutid 1,0 mg/hafta</td><td class="same">—</td><td class="new">2-tip QD + SBK: eGFR 25–49 va uACR ≥10 yoki eGFR 50–74 va uACR ≥30 mg/mmol [1]</td><td class="cls">I A</td></tr>
-<tr><td>Statin</td><td class="same">—</td><td class="new">eGFR &lt;60, dializsiz: lipidlardan qat’i nazar intensiv statin ± ezetimib [1]</td><td class="cls">I A</td></tr>
-<tr><td>Aspirin, birlamchi profilaktika</td><td class="same">—</td><td class="warn">eGFR &lt;60, simptomli ASKVK yo‘q: muntazam antiagregant tavsiya etilmaydi [1]</td><td class="cls r">III B1</td></tr>
-</table>
-<div class="foot">I — tavsiya etiladi; IIa — ko‘rib chiqilishi kerak; III — tavsiya etilmaydi. 3 mg/mmol ≈ 30 mg/g; 30 mg/mmol ≈ 300 mg/g.</div>
-<div class="src">QD — qandli diabet; ASKVK — aterosklerotik yurak-qon tomir kasalligi. Raqamlar maqoladagi manbalar ro‘yxatiga ishora qiladi.</div>
-</div></body></html>
+</style></head><body><style>:root{--H:650px}
+.flow{display:flex;flex-direction:column;gap:9px}
+.node{display:grid;grid-template-columns:250px 1fr;gap:18px;align-items:center}
+.node b{margin:0}
+.down{text-align:center;color:var(--emerald);font-size:18px;line-height:1}</style>
+<div class="fig"><div class="top"><h1>KYK bemorida SBK: <em>ESC 2026 algoritmi</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div><div class="flow"><div class="node n-deep"><b>1. Skrining</b><span>KYK bor har bir bemor: eGFR + UACR (I, C). Surunkalilik: 3 oy oralig‘ida 2 marta (I, C) [1, 2]</span></div><div class="down">↓</div><div class="node n-white"><b>2. Xavfni baholash</b><span>SCORE2/SCORE2-OP + CKD Add-On · 2-tip diabet: SCORE2-Diabetes · aterosklerotik KYK: SMART2 (I, B) [1]</span></div><div class="down">↓</div><div class="node n-dark"><b>3. Hamma SBK bemoriga poydevor</b><span>Maksimal tolerantlik dozasidagi iAPF yoki ARB (I, A) + SGLT2 ingibitori, eGFR ≥20 (I, A) [1]</span></div><div class="down">↓</div><div class="node n-amb"><b>4. 2-tip diabet + albuminuriya</b><span>Finerenon: eGFR ≥25, UACR ≥3 mg/mmol (I, A). Semaglutid 1,0 mg/hafta: eGFR 25–49 va UACR ≥10 yoki eGFR 50–74 va UACR ≥30 mg/mmol (I, A) [1]</span></div><div class="down">↓</div><div class="node n-white"><b>5. KYK davosini moslash</b><span>eGFR <60: intensiv statin (I, A) · sistolik AQB 120–129, agar eGFR ≥30 (I, A) · BF: DOAC, eGFR ≥30 (I, A); Xa omil ingibitori, eGFR 15–29 (IIa, B1) [1]</span></div></div><div class="src">Manbalar: [1], [2]</div></div></body></html>
