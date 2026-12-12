@@ -1,0 +1,8 @@
+{"kicker":"Afsona va dalil · Gastroenterologiya",
+"h1":"«Disbakterioz»:<br>tahlil bor,<br><em>tashxis yo‘q</em>",
+"sub":"Probiotiklar haqida 4 afsona va dalillar",
+"lbl":"AFSONA → DALIL","pill":"4 afsona","h3":"Probiotik va «disbakterioz»","small":"Cochrane, RNT va ESPGHAN 2023",
+"rows":[["Ekma disbakteriozni ko‘rsatadi","ta’rifi yo‘q","bad"],["Har antibiotikka probiotik","xavf bo‘lsa","ok"],["Bolalar ich ketishini davolaydi","foyda yo‘q","bad"],["Har kimga zararsiz","ICU: xavf","bad"]],
+"quote":"«Mikroflorani qachon tiklayman?»","ask":"Siz nima deysiz?",
+"points":[["search","Najas ekmasi nimani ko‘rsatadi?"],["pill","Antibiotik bilan probiotik kimga?"],["q","Bolada ich ketishida foydasi bormi?"],["alert","Probiotik kimga xavfli?"]],
+"css16":"h1{font-size:74px}","css45":"h1{font-size:96px}"}
