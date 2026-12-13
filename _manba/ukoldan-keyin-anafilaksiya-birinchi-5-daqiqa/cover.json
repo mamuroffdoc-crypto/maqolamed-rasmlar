@@ -1,0 +1,6 @@
+{"kicker":"Klinik holat · Allergologiya",
+"h1":"Ukoldan keyin<br>anafilaksiya:<br><em>birinchi 5 daqiqa</em>",
+"sub":"Birinchi dori adrenalin, son mushagiga",
+"points":[["q","Anafilaksiyami yoki oddiy allergiya?"],["syringe","Adrenalin qancha va qayerga?"],["clock","Qachon qayta yuboriladi?"],["pill","Prednizolon va dimedrol kerakmi?"]],
+"card":"<div class=\"ch\"><span class=\"lbl\">BEMOR</span><span class=\"pill\">Muolaja xonasi</span></div><h3>Buxgalter ayol, 32 yosh<small>Seftriakson 1 g m/i, 3 daqiqadan keyin</small></h3><div class=\"rows\"><div class=\"row\"><span>Teri</span><span>eshakemi, qichishish</span></div><div class=\"row\"><span>Ovoz</span><span>bo‘g‘ilgan</span></div><div class=\"row\"><span>Arterial bosim</span><span style=\"color:#E8A08F\">78/40</span></div><div class=\"row\"><span>Tomir urishi</span><span>128/daq</span></div><div class=\"row\"><span>SpO2</span><span>91%</span></div></div><div class=\"quote\">«Prednizolon bilan dimedrolni torting!»</div><div class=\"ask\">Siz nima qilardingiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+"css16":"h1{font-size:72px}","css45":"h1{font-size:96px}"}
