@@ -31,23 +31,28 @@ td.warn{background:var(--redbg)}
 .note b{color:var(--deep)}
 .src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
 .arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
-</style></head><body><style>:root{--H:800px}
-.st{display:grid;grid-template-columns:1fr 360px;gap:16px;align-items:stretch}
-.ar{height:22px;display:flex;justify-content:flex-start;padding-left:200px;align-items:center;color:var(--emerald);font-size:18px}
-.out{display:flex;align-items:center}
-.out .node{width:100%}
-.node{font-size:15.5px}
-.foot{margin-top:14px;font-size:14px;color:var(--muted)}
-</style>
-<div class="fig"><div class="top"><h1>Spirometriyani o‘qish:<br><em>4 qadam</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
-<div class="st"><div class="node n-dark"><b>1-qadam. Sifat</b>Kamida 3 ta maqbul urinish · ikki eng katta FEV1 va FVC farqi ≤150 ml · sifat bahosi A–F · qisqa ta’sirli β2-agonist 4–6 soat oldin to‘xtatilganmi? [1]</div><div class="out"><div class="node n-red"><b>Yo‘q →</b>Talqin qilmang, testni qayta o‘tkazing</div></div></div>
-<div class="ar">▼ ha</div>
-<div class="st"><div class="node n-dark"><b>2-qadam. Obstruksiya bormi?</b>FEV1/FVC LLN dan past (z &lt; −1,645)? [2]</div><div class="out"><div class="node n-amb"><b>Ha → obstruksiya</b>GOLD: SOO‘K uchun bronxodilatatordan keyingi FEV1/FVC &lt; 0,7 [3]</div></div></div>
-<div class="ar">▼ yo‘q</div>
-<div class="st"><div class="node n-dark"><b>3-qadam. FVC yoki FEV1 past, nisbat normalmi?</b>FVC yoki FEV1 LLN dan past [2, 3]</div><div class="out"><div class="node n-amb"><b>Ha →</b>Restriksiyaga shubha yoki PRISm — TLC o‘lchang [2, 3]</div></div></div>
-<div class="ar">▼ yo‘q</div>
-<div class="st"><div class="node n-white"><b>Spirometriya normal</b>Hansirashning boshqa sabablarini izlang</div><div></div></div>
-<div style="height:16px"></div>
-<div class="node n-deep"><b>4-qadam. Og‘irlik va bronxodilatator javobi</b>FEV1 z-skori: −2,5 dan yuqori — yengil · −2,5 dan −4 gacha — o‘rtacha · −4 dan past — og‘ir [2]<br>Bronxodilatator javobi: FEV1 yoki FVC o‘sishi kutilgan qiymatning 10% idan ko‘p [2]</div>
-<div class="src">LLN — normaning quyi chegarasi; TLC — o‘pkaning umumiy sig‘imi; PRISm — saqlangan nisbatli buzilgan spirometriya. z-skorlar GLI tenglamalari bilan hisoblanadi.</div>
-</div></body></html>
+</style></head><body><style>:root{--H:660px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.st{border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.38}
+.st .n{font-family:"DM Serif Display",serif;font-size:40px;line-height:1}
+.st h3{font-size:17px}
+.st ul{padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.st .k{margin-top:auto;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600}
+.s1{background:var(--deep);color:var(--cream)} .s1 .k{background:rgba(127,201,160,.18);color:var(--mint)}
+.s2{background:var(--emerald);color:var(--cream)} .s2 .k{background:rgba(250,247,240,.14)}
+.s3{background:#fff;border:1.5px solid #BFDCCB} .s3 .k{background:var(--tint);color:var(--emerald)}
+.s4{background:#fff;border:1.5px solid #BFDCCB} .s4 .k{background:var(--tint);color:var(--emerald)}
+.conf{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cbox{background:var(--amberbg);border:1.5px solid #EBD3A9;border-radius:14px;padding:13px 18px;font-size:15px;line-height:1.4}
+.cbox b{color:#8A5A14}
+.src{position:static;margin-top:10px;text-align:right}</style>
+<div class="fig"><div class="top"><h1>Spirometriya: <em>4 qadamda o‘qish</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<div class="steps">
+<div class="st s1"><div class="n">1</div><h3>Sifat</h3><ul><li>≥3 yaroqli urinish</li><li>FEV1 va FVC farqi ≤0,150 l</li><li>Plato (&lt;0,025 l / 1 s) yoki 15 s</li><li>Orqaga ekstrapolyatsiya &lt;5% FVC yoki 0,100 l</li></ul><div class="k">Yaroqsiz bo‘lsa: takrorlang [1]</div></div>
+<div class="st s2"><div class="n">2</div><h3>Obstruksiya</h3><ul><li>FEV1/FVC &lt; LLN (z &lt; −1,645) — ERS/ATS [2]</li><li>Bronxolitikdan keyin FEV1/FVC &lt;0,70 — GOLD [4]</li><li>Keksa chekmaganlarda 0,70 ortiqcha tashxis beradi</li></ul><div class="k">Bahsli: LLN yoki 0,70</div></div>
+<div class="st s3"><div class="n">3</div><h3>FVC past, nisbat normal</h3><ul><li>Restriksiya faqat TLC bilan tasdiqlanadi [2]</li><li>TLC normal: nospetsifik pattern</li><li>Chekuvchida: PRISm, kuzatuv [4, 6]</li></ul><div class="k">«Past FVC» ≠ restriksiya</div></div>
+<div class="st s4"><div class="n">4</div><h3>Javob va og‘irlik</h3><ul><li>Bronxolitik javobi: FEV1 yoki FVC &gt;10% bashoratdan [2]</li><li>z-skor: −1,65…−2,5 yengil; −2,51…−4 o‘rtacha; &lt;−4,1 og‘ir [2]</li><li>GOLD 1–4: ≥80 / 50–79 / 30–49 / &lt;30% [4]</li></ul><div class="k">Eski «12% va 200 ml» emas</div></div>
+</div>
+<div class="conf"><div class="cbox"><b>0,70 qarshi:</b> 70 yoshdan katta sog‘lom, chekmaganlarning ~35% ida FEV1/FVC &lt;70% [3]</div>
+<div class="cbox"><b>0,70 tarafdori:</b> 24 207 kishi, 15 yil: 0,70 kasalxonaga yotish va o‘limni LLN dan yomon bashorat qilmagan [5]</div></div>
+<div class="src">Manbalar: [1] ATS/ERS 2019; [2] ERS/ATS 2022; [3] Hardie 2002; [4] GOLD 2026; [5] Bhatt 2019; [6] Rotterdam. LLN — normaning pastki chegarasi.</div></div></body></html>

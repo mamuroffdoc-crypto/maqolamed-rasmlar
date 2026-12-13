@@ -1,0 +1,6 @@
+{"kicker":"Tahlil o‘qish · Pulmonologiya",
+"h1":"Spirometriya:<br>4 qadamda<br><em>to‘g‘ri o‘qish</em>",
+"sub":"0,70 mi yoki LLN? Foiz emas, z-skor",
+"points":[["check","Natijaga ishonsa bo‘ladimi?"],["chart","Obstruksiya: 0,70 yoki LLN?"],["search","Past FVC restriksiyami?"],["wave","Bronxolitik javobi qanday baholanadi?"]],
+"card":"<div class=\"ch\"><span class=\"lbl\">SPIROMETRIYA: 4 QADAM</span><span class=\"pill\">ERS/ATS 2022</span></div><h3>Bemor, 72 yosh, chekmagan<small>FEV1/FVC 0,67 · «SOO‘K» xulosasi</small></h3><div class=\"rows\"><div class=\"row\"><span>1. Sifat</span><span>≥3 urinish, ≤0,150 l</span></div><div class=\"row\"><span>2. Obstruksiya</span><span class=\"ok\">FEV1/FVC &lt; LLN</span></div><div class=\"row\"><span>3. Past FVC</span><span>TLC kerak</span></div><div class=\"row\"><span>4. Bronxolitik javobi</span><span>&gt;10% bashoratdan</span></div><div class=\"row\"><span>Og‘irlik</span><span>z-skor</span></div></div><div class=\"quote\">«Endi umrbod ingalyator ishlataymi?»</div><div class=\"ask\">Siz nima qilardingiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+"css16":"h1{font-size:76px}","css45":"h1{font-size:100px}"}
