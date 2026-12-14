@@ -1,0 +1,6 @@
+{"kicker":"Klinik savol · Kardiologiya",
+"h1":"«Ishchi bosim»<br>150/90:<br><em>davolaymizmi?</em>",
+"sub":"O‘zini yaxshi his qilish bosim normal degani emas",
+"points":[["heart","Bosimni his qilib bo‘ladimi?"],["alert","150/90 qanchalik xavfli?"],["target","Maqsad qancha?"],["home","Nega uyda tasdiqlash kerak?"]],
+"card":"<div class=\"ch\"><span class=\"lbl\">RAQAMLARDA</span><span class=\"pill\">ESC 2024</span></div><h3>Arterial bosim<small>Tashxis va davo maqsadi</small></h3><div class=\"rows\"><div class=\"row\"><span>Gipertenziya (klinikada)</span><span>≥140/90</span></div><div class=\"row\"><span>Uyda o‘lchaganda</span><span>≥135/85</span></div><div class=\"row\"><span>Maqsad (sistolik)</span><span class=\"ok\">120–129</span></div><div class=\"row\"><span>Har −10 mm sistolik</span><span>insult −27%</span></div><div class=\"row\"><span>Har +20 mm (40–69 yosh)</span><span>insult o‘limi &gt;2×</span></div></div><div class=\"quote\">«Bu mening ishchi bosimim»</div><div class=\"ask\">Siz nima qilardingiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+"css16":"h1{font-size:74px}","css45":"h1{font-size:100px}"}
