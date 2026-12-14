@@ -1,0 +1,6 @@
+{"kicker":"Tahlil o‘qish · Umumiy amaliyot",
+"h1":"Biorezonans:<br>tahlilmi yoki<br><em>tomosha?</em>",
+"sub":"Ekrandagi «12 ta allergen» ko‘r sinovdan o‘tganmi?",
+"points":[["eye","Ko‘r sinovda nima chiqdi?"],["drop","Nega suv ham «allergen»?"],["scale","LR ≈1 nimani anglatadi?"],["book","Tavsiyanomalar nima deydi?"]],
+"card":"<div class=\"ch\"><span class=\"lbl\">KO‘R SINOV NATIJASI</span><span class=\"pill\">BMJ, 2001</span></div><h3>Elektrodermal (Vega) test<small>«Allergik» javoblar ulushi</small></h3><div class=\"rows\"><div class=\"row\"><span>Atopiklar</span><span>26%</span></div><div class=\"row\"><span>Atopik bo‘lmaganlar</span><span>25%</span></div><div class=\"row\"><span>Distillangan suv</span><span>23–26%</span></div><div class=\"row\"><span>Ehtimollik nisbati</span><span class=\"ok\">≈1</span></div><div class=\"row\"><span>NICE, S2k, ASCIA</span><span>ishlatilmaydi</span></div></div><div class=\"quote\">«Mana, hammasi yozilgan»</div><div class=\"ask\">Siz nima deysiz?<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M13 6l6 6-6 6\"/></svg></div>",
+"css16":"h1{font-size:80px}","css45":"h1{font-size:104px}"}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,900px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,900px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px;line-height:1.35}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 18px 2px;font-weight:700}
+td{background:#fff;padding:13px 18px;vertical-align:middle}
+td:first-child{border-radius:12px 0 0 12px;font-weight:700;color:var(--deep)}
+td:last-child{border-radius:0 12px 12px 0}
+td.new{background:var(--tint)} td.same{background:#F1EEE6;color:var(--muted)}
+td.warn{background:var(--redbg)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.b-new{background:var(--emerald);color:var(--cream)} .b-same{background:#E2DED3;color:var(--muted)} .b-red{background:var(--red);color:#fff} .b-amb{background:var(--amber);color:#fff}
+.muted{color:var(--muted)}
+.node{border-radius:14px;padding:14px 18px;font-size:16px;line-height:1.38}
+.node b{display:block;font-size:17px;margin-bottom:3px}
+.n-dark{background:var(--emerald);color:var(--cream)} .n-deep{background:var(--deep);color:var(--cream)}
+.n-white{background:#fff;border:1.5px solid #BFDCCB} .n-amb{background:#fff;border:1.5px solid #EBD3A9} .n-red{background:var(--redbg);border:1.5px solid #E8C3BA}
+.tagc{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.t-g{background:#DDEFE5;color:var(--emerald)} .t-a{background:var(--amberbg);color:#8A5A14} .t-r{background:var(--redbg);color:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:14px 18px;border-radius:12px;background:#EEF2EE;font-size:15px;line-height:1.4}
+.note b{color:var(--deep)}
+.src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
+.arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
+</style></head><body>
+<style>:root{--H:640px}
+.wrap{display:grid;grid-template-columns:520px 1fr;gap:22px}
+.panel{background:#fff;border-radius:16px;padding:20px 24px;border:1.5px solid #BFDCCB}
+.panel h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.panel .s{font-size:14px;color:var(--muted);margin-bottom:14px;line-height:1.35}
+.bar{display:grid;grid-template-columns:170px 1fr 58px;align-items:center;gap:12px;margin:12px 0;font-size:15px}
+.bar .t{font-weight:600;color:var(--deep);line-height:1.25}
+.bar .tr{height:30px;background:#EEF2EE;border-radius:8px;overflow:hidden}
+.bar .f{height:100%;border-radius:8px}
+.bar .v{font-weight:700;font-size:18px;color:var(--deep);text-align:right}
+.f1{background:var(--emerald)} .f2{background:var(--green)} .f3{background:var(--amber)}
+.grp{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--emerald);margin-top:14px;text-transform:uppercase}
+.verdict{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--redbg);font-size:15px;line-height:1.4}
+.qs{display:flex;flex-direction:column;gap:10px}
+.q{display:grid;grid-template-columns:44px 1fr 210px;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:13px 16px;border:1.5px solid #BFDCCB}
+.q .n{font-family:"DM Serif Display",serif;font-size:34px;color:var(--emerald);line-height:1}
+.q b{display:block;font-size:16px;color:var(--deep)} .q span{font-size:14px;color:var(--muted)}
+.q .a{padding:9px 12px;border-radius:10px;background:var(--redbg);color:var(--red);font-weight:700;font-size:14px;line-height:1.3}
+.src{position:static;margin-top:14px;text-align:right}
+</style>
+<div class="fig"><div class="top"><h1>«Kompyuter diagnostikasi»: <em>ko‘r sinovda nima chiqdi?</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<div class="wrap">
+<div class="panel"><h3>Lewith, BMJ 2001 [1]</h3><div class="s">Vega testi, 15 atopik va 15 atopik bo‘lmagan kishi, har biriga 54 ta ko‘r test. «Allergik» javoblar ulushi:</div>
+<div class="grp">Barcha ampulalar</div>
+<div class="bar"><span class="t">Atopiklar</span><div class="tr"><div class="f f1" style="width:52%"></div></div><span class="v">26%</span></div>
+<div class="bar"><span class="t">Atopik bo‘lmaganlar</span><div class="tr"><div class="f f2" style="width:50%"></div></div><span class="v">25%</span></div>
+<div class="grp">Distillangan suvli ampula</div>
+<div class="bar"><span class="t">Atopiklar</span><div class="tr"><div class="f f3" style="width:52%"></div></div><span class="v">26%</span></div>
+<div class="bar"><span class="t">Atopik bo‘lmaganlar</span><div class="tr"><div class="f f3" style="width:46%"></div></div><span class="v">23%</span></div>
+<div class="verdict"><b>Xulosa:</b> test allergiyasi bor va yo‘q odamni ajrata olmagan, suvni ham «allergen» degan.</div></div>
+<div class="qs">
+<div class="q"><div class="n">1</div><div><b>Oltin standart bilan ko‘r taqqoslanganmi?</b><span>Teri sinamasi bilan solishtirilgan</span></div><div class="a">Farq yo‘q: 26% va 25% [1]</div></div>
+<div class="q"><div class="n">2</div><div><b>Natija takrorlanadimi?</b><span>3 operator, 3 seans</span></div><div class="a">Hech kimda izchil to‘g‘ri tashxis yo‘q [1]</div></div>
+<div class="q"><div class="n">3</div><div><b>Ehtimollik nisbati (LR) qancha?</b><span>Test qarorni o‘zgartiradimi?</span></div><div class="a">LR ≈1: ehtimol o‘zgarmaydi (bizning hisob)</div></div>
+<div class="q"><div class="n">4</div><div><b>Tavsiyanomalar nima deydi?</b><span>NICE CG116, S2k 2021, ASCIA</span></div><div class="a">Allergiya tashxisida ishlatilmaydi [4]–[6]</div></div>
+<div class="q" style="border-color:#BFDCCB;background:var(--tint)"><div class="n">✓</div><div><b>Nima ishlaydi</b><span>Anamnez, keyin kerak bo‘lsa teri sinamasi yoki spetsifik IgE [4]</span></div><div class="a" style="background:#DDEFE5;color:var(--emerald)">Natija faqat anamnez bilan talqin qilinadi</div></div>
+</div></div>
+<div class="src">Manbalar: [1] Lewith 2001; [4] NICE CG116; [5] ASCIA; [6] DGAKI S2k 2021. LR — ehtimollik nisbati.</div></div></body></html>
