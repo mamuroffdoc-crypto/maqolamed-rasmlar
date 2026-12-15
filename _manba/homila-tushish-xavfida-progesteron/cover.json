@@ -1,0 +1,58 @@
+{
+ "kicker": "Tavsiyanoma · Akusherlik-ginekologiya",
+ "h1": "Homila tushish<br>xavfida progesteron:<br><em>kimga kerak?</em>",
+ "sub": "PROMISE, PRISM, Cochrane, ESHRE va NICE nima deydi.",
+ "lbl": "NIMA O‘ZGARDI",
+ "pill": "NICE · ESHRE",
+ "h3": "Homila tushish xavfi",
+ "small": "Amaliyotimizda → hozirgi dalil",
+ "rows": [
+  [
+   "Kimga",
+   "qon ketishi + oldingi tushish",
+   "ok"
+  ],
+  [
+   "Qon ketishisiz",
+   "foyda yo‘q",
+   "ok"
+  ],
+  [
+   "Dori",
+   "vaginal progesteron",
+   "ok"
+  ],
+  [
+   "Doza",
+   "400 mg × 2",
+   "ok"
+  ],
+  [
+   "Muddat",
+   "20 → 16 hafta",
+   "ok"
+  ]
+ ],
+ "quote": "«Didrogesteron 20 haftagacha shartmi?»",
+ "ask": "Siz nima deysiz?",
+ "points": [
+  [
+   "q",
+   "Kimga progesteron kerak?"
+  ],
+  [
+   "list",
+   "Qon ketishisiz foyda bormi?"
+  ],
+  [
+   "pill",
+   "Didrogesteron ishlaydimi?"
+  ],
+  [
+   "clock",
+   "16 haftami, 20 haftami?"
+  ]
+ ],
+ "css16": "h1{font-size:58px} .card{width:440px}",
+ "css45": "h1{font-size:84px}"
+}
