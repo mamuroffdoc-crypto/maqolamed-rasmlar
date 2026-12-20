@@ -1,0 +1,58 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,900px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,900px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px;line-height:1.35}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 18px 2px;font-weight:700}
+td{background:#fff;padding:13px 18px;vertical-align:middle}
+td:first-child{border-radius:12px 0 0 12px;font-weight:700;color:var(--deep)}
+td:last-child{border-radius:0 12px 12px 0}
+td.new{background:var(--tint)} td.same{background:#F1EEE6;color:var(--muted)}
+td.warn{background:var(--redbg)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.b-new{background:var(--emerald);color:var(--cream)} .b-same{background:#E2DED3;color:var(--muted)} .b-red{background:var(--red);color:#fff} .b-amb{background:var(--amber);color:#fff}
+.muted{color:var(--muted)}
+.node{border-radius:14px;padding:14px 18px;font-size:16px;line-height:1.38}
+.node b{display:block;font-size:17px;margin-bottom:3px}
+.n-dark{background:var(--emerald);color:var(--cream)} .n-deep{background:var(--deep);color:var(--cream)}
+.n-white{background:#fff;border:1.5px solid #BFDCCB} .n-amb{background:#fff;border:1.5px solid #EBD3A9} .n-red{background:var(--redbg);border:1.5px solid #E8C3BA}
+.tagc{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.t-g{background:#DDEFE5;color:var(--emerald)} .t-a{background:var(--amberbg);color:#8A5A14} .t-r{background:var(--redbg);color:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:14px 18px;border-radius:12px;background:#EEF2EE;font-size:15px;line-height:1.4}
+.note b{color:var(--deep)}
+.src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
+.arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
+</style></head><body><style>:root{--H:800px}
+table{border-spacing:0 7px;font-size:15.5px}
+td{padding:11px 16px}
+td:first-child{width:200px}
+td.old{width:270px}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.note{position:static;margin-top:16px}
+</style>
+<div class="fig"><div class="top"><h1>2-tip diabet davosi:<br><em>oldin va ADA/EASD 2026</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<table>
+<tr><th>Vaziyat</th><th>Oldin</th><th>ADA/EASD 2026</th></tr>
+<tr><td>Birinchi dori</td><td class="same old">Hammaga metformin</td><td class="new"><span class="badge b-new">YANGI</span>Bemor profiliga qarab; ko‘pchilikka SGLT2i va/yoki GLP-1 asosidagi davo erta, tashxisdan</td></tr>
+<tr><td>ASKVK</td><td class="same old">Metformin fonida qo‘shiladi</td><td class="new"><span class="badge b-new">YANGI</span>GLP-1 asosidagi davo yoki SGLT2i, metformindan qat’i nazar</td></tr>
+<tr><td>Yurak yetishmovchiligi</td><td class="same old">Metformin fonida qo‘shiladi</td><td class="new"><span class="badge b-new">YANGI</span>SGLT2 ingibitori, otish fraksiyasidan qat’i nazar</td></tr>
+<tr><td>SBK</td><td class="same old">Metformin fonida qo‘shiladi</td><td class="new"><span class="badge b-new">YANGI</span>SGLT2 ingibitori, albuminuriyadan qat’i nazar</td></tr>
+<tr><td>Semizlik, MASLD</td><td class="same old">Tanlov HbA1c ga qarab</td><td class="new"><span class="badge b-new">YANGI</span>Vazn kamaytiruvchi dori; MASLD da GLP-1 asosidagi davo</td></tr>
+<tr><td>Metformin</td><td class="same old">Hamma uchun birinchi qadam</td><td><span class="badge b-same">QOLDI</span>Yuqori samarali, arzon variant; SKF &lt;30 da qarshi ko‘rsatma</td></tr>
+</table>
+<div class="ev">
+<div class="node n-white"><b>Foyda metforminsiz ham saqlanadi</b>SGLT2i (6 ta RNT, 51 743 bemor): YuY gospitalizatsiyasi yoki YuQT o‘limi HR 0,79 metformin bilan, 0,74 metforminsiz [3]. Semaglutid: MACE HR 0,70 va 0,86, farq ahamiyatsiz [4]</div>
+<div class="node n-dark"><b>Mutlaq foyda xavfga bog‘liq</b>SOUL (ASKVK va/yoki SBK): MACE 12,0% va 13,8%, HR 0,86; taxminan 56 bemor 4 yil davolanadi (bizning hisob) [6]. UKPDS 34: metformin umumiy o‘limni 36% ga kamaytirgan [5]</div>
+</div>
+<div class="note"><b>Eslatma:</b> «uchinchi qator» degan tushuncha konsensusda yo‘q. Narx to‘siq bo‘lsa, qimmat dorilar avval eng yuqori xavfli bemorlarga beriladi [1].</div>
+<div class="src">Manbalar: [1], [3]–[6]. ASKVK: aterosklerotik yurak-qon tomir kasalligi; YuY: yurak yetishmovchiligi; YuQT: yurak-qon tomir</div>
+</div></body></html>

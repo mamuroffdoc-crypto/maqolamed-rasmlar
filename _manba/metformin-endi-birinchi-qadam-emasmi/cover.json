@@ -1,0 +1,57 @@
+{
+ "kicker": "Tavsiyanoma · Endokrinologiya",
+ "h1": "Metformin endi<br>birinchi qadam<br><em>emasmi?</em>",
+ "sub": "ADA/EASD 2026: nima o‘zgardi va nima o‘zgarmadi.",
+ "lbl": "NIMA O‘ZGARDI",
+ "pill": "ADA/EASD 2026",
+ "h3": "2-tip qandli diabet",
+ "small": "Oldin → endi",
+ "rows": [
+  [
+   "Birinchi qadam",
+   "bemor profiliga qarab",
+   "ok"
+  ],
+  [
+   "SGLT2i / GLP-1",
+   "erta, tashxisdan",
+   "ok"
+  ],
+  [
+   "ASKVK, YuY, SBK",
+   "metformindan qat’i nazar",
+   "ok"
+  ],
+  [
+   "Metformin",
+   "arzon, samarali variant",
+   "ok"
+  ],
+  [
+   "«Uchinchi qator»",
+   "konsensusda yo‘q",
+   "ok"
+  ]
+ ],
+ "quote": "«Metformin endi uchinchi qatormi?»",
+ "ask": "Siz nima deysiz?",
+ "points": [
+  [
+   "q",
+   "Nima o‘zgardi?"
+  ],
+  [
+   "heart",
+   "Foyda metforminga bog‘liqmi?"
+  ],
+  [
+   "pill",
+   "Metformin qayerda qoldi?"
+  ],
+  [
+   "list",
+   "Narx to‘siq bo‘lsa?"
+  ]
+ ],
+ "css16": "h1{font-size:66px} .card{width:450px}"
+}
