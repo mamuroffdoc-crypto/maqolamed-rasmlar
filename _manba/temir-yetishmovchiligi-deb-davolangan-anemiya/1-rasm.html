@@ -1,0 +1,63 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,900px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,900px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px;line-height:1.35}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 18px 2px;font-weight:700}
+td{background:#fff;padding:13px 18px;vertical-align:middle}
+td:first-child{border-radius:12px 0 0 12px;font-weight:700;color:var(--deep)}
+td:last-child{border-radius:0 12px 12px 0}
+td.new{background:var(--tint)} td.same{background:#F1EEE6;color:var(--muted)}
+td.warn{background:var(--redbg)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.b-new{background:var(--emerald);color:var(--cream)} .b-same{background:#E2DED3;color:var(--muted)} .b-red{background:var(--red);color:#fff} .b-amb{background:var(--amber);color:#fff}
+.muted{color:var(--muted)}
+.node{border-radius:14px;padding:14px 18px;font-size:16px;line-height:1.38}
+.node b{display:block;font-size:17px;margin-bottom:3px}
+.n-dark{background:var(--emerald);color:var(--cream)} .n-deep{background:var(--deep);color:var(--cream)}
+.n-white{background:#fff;border:1.5px solid #BFDCCB} .n-amb{background:#fff;border:1.5px solid #EBD3A9} .n-red{background:var(--redbg);border:1.5px solid #E8C3BA}
+.tagc{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.t-g{background:#DDEFE5;color:var(--emerald)} .t-a{background:var(--amberbg);color:#8A5A14} .t-r{background:var(--redbg);color:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:14px 18px;border-radius:12px;background:#EEF2EE;font-size:15px;line-height:1.4}
+.note b{color:var(--deep)}
+.src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
+.arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
+</style></head>
+<body><style>:root{--H:765px}
+.top{margin-bottom:14px}
+table{border-spacing:0 6px;font-size:15px}
+td{padding:10px 15px}
+td:first-child{width:190px}
+th{padding-left:15px}
+.c1{background:#fff}.c2{background:var(--tint)}.c3{background:var(--amberbg)}
+.row2{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-top:10px}
+.row2 .node{font-size:14.5px}
+.row2 .node b{font-size:18px}
+.src{position:static;text-align:right;margin-top:10px}
+</style>
+<div class="fig"><div class="top"><h1>Mikrotsitar anemiya temirga javob bermasa:<br><em>tahlilni qanday o‘qiymiz</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<table>
+<tr><th>Ko‘rsatkich</th><th style="width:27%">Temir tanqisligi</th><th style="width:27%"><span style="text-transform:none;letter-spacing:.06em">β</span>-TALASSEMIYA TASHUVCHILIGI</th><th>Yallig‘lanish anemiyasi</th></tr>
+<tr><td>Eritrotsitlar soni</td><td class="c1">Kamaygan</td><td class="c2">Me’yorda yoki ko‘paygan</td><td class="c3">Kamaygan</td></tr>
+<tr><td>MCV</td><td class="c1">Past</td><td class="c2">Past</td><td class="c3">Ko‘pincha me’yorda, mikrotsitoz kam</td></tr>
+<tr><td>Mentzer (MCV / eritrotsit)</td><td class="c1">&gt;13</td><td class="c2"><b>&lt;13</b> (sezuvchanlik 0,82, o‘ziga xoslik 0,85)</td><td class="c3">Qo‘llanmaydi</td></tr>
+<tr><td>Ferritin</td><td class="c1"><b>&lt;15 mkg/l</b> (sog‘lom), klinikada &lt;45 ng/ml; yallig‘lanishda &lt;70</td><td class="c2">Me’yorda</td><td class="c3">Me’yorda yoki yuqori, ko‘pincha &gt;100 mkg/l</td></tr>
+<tr><td>TSAT</td><td class="c1">Past</td><td class="c2">Me’yorda</td><td class="c3">Past</td></tr>
+<tr><td>HbA2</td><td class="c1">Me’yorda; Hb &lt;80 g/l bo‘lsa ~0,5% gacha pasayishi mumkin</td><td class="c2"><b>≥3,5%</b> va MCH &lt;27 pg</td><td class="c3">Me’yorda</td></tr>
+<tr><td>Og‘iz orqali temirga javob</td><td class="c1"><b>2 haftada ≥10 g/l</b>, 4 haftada ~20 g/l</td><td class="c2">Yo‘q</td><td class="c3">Sust; 20–85% ida temir tanqisligi ham bor</td></tr>
+</table>
+<div class="row2">
+<div class="node n-white"><b>Bizning bemor</b>Hb 106 g/l, MCV 64 fl, MCH 19 pg, eritrotsitlar 5,6 × 10¹²/l → Mentzer 11,4; ferritin 85 ng/ml, CRP me’yorda; HbA2 5,1% → β-talassemiya tashuvchiligi</div>
+<div class="node n-amb"><b>MCV me’yorda bo‘lsa ham</b>temir va B12 tanqisligi birga bo‘lishi mumkin. B12 &lt;180 ng/l: tanqislik; 180–350 ng/l: noaniq zona (NICE NG239)</div>
+</div>
+<div class="src">Manbalar: [1] JSST 2020, [2] AGA 2020, [3] BSG 2021, [5] Hoffmann 2015, [6] BSH 2023, [7] Weiss 2019, [8] NICE NG239. TSAT: transferrinning temir bilan to‘yinishi</div>
+</div></body></html>
