@@ -1,0 +1,81 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,900px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,900px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px;line-height:1.35}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 18px 2px;font-weight:700}
+td{background:#fff;padding:13px 18px;vertical-align:middle}
+td:first-child{border-radius:12px 0 0 12px;font-weight:700;color:var(--deep)}
+td:last-child{border-radius:0 12px 12px 0}
+td.new{background:var(--tint)} td.same{background:#F1EEE6;color:var(--muted)}
+td.warn{background:var(--redbg)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.b-new{background:var(--emerald);color:var(--cream)} .b-same{background:#E2DED3;color:var(--muted)} .b-red{background:var(--red);color:#fff} .b-amb{background:var(--amber);color:#fff}
+.muted{color:var(--muted)}
+.node{border-radius:14px;padding:14px 18px;font-size:16px;line-height:1.38}
+.node b{display:block;font-size:17px;margin-bottom:3px}
+.n-dark{background:var(--emerald);color:var(--cream)} .n-deep{background:var(--deep);color:var(--cream)}
+.n-white{background:#fff;border:1.5px solid #BFDCCB} .n-amb{background:#fff;border:1.5px solid #EBD3A9} .n-red{background:var(--redbg);border:1.5px solid #E8C3BA}
+.tagc{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.t-g{background:#DDEFE5;color:var(--emerald)} .t-a{background:var(--amberbg);color:#8A5A14} .t-r{background:var(--redbg);color:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:14px 18px;border-radius:12px;background:#EEF2EE;font-size:15px;line-height:1.4}
+.note b{color:var(--deep)}
+.src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
+.arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
+</style></head>
+<body><style>:root{--H:705px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:#fff;border:1.5px solid #BFDCCB;border-radius:16px;padding:16px 16px 14px;display:flex;flex-direction:column}
+.step .no{font-family:"DM Serif Display",serif;font-size:30px;color:var(--green);line-height:1}
+.step h3{font-size:18px;color:var(--deep);margin:6px 0 8px;line-height:1.2}
+.step ul{list-style:none;font-size:14.5px;line-height:1.4}
+.step li{padding-left:14px;position:relative;margin-bottom:5px}
+.step li:before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.step .warn{margin-top:auto;background:var(--redbg);color:#7A2E22;border-radius:10px;padding:8px 10px;font-size:13.5px;line-height:1.35}
+.ev{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.ev .node{font-size:14px}
+.ev .node b{font-size:24px;font-family:"DM Serif Display",serif;font-weight:400;margin-bottom:4px}
+.src{position:static;text-align:right;margin-top:12px}
+</style>
+<div class="fig"><div class="top"><h1>Takroriy «bronxit»:<br><em>bronxoektaziyani qanday izlaymiz</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<div class="steps">
+<div class="step"><div class="no">1</div><h3>Kimga KT?</h3><ul>
+<li>Doimiy yiringli yoki shilliq-yiringli balg‘am</li>
+<li>Takroriy ko‘krak infeksiyalari</li>
+<li>Revmatoid artrit yoki ichak yallig‘lanish kasalligida balg‘amli yo‘tal</li>
+<li>SOO‘K: yiliga ≥2 huruj va ilgari <i>Pseudomonas</i></li></ul>
+<div class="warn">Oddiy rentgen bronxoektaziyani istisno qilmaydi</div></div>
+<div class="step"><div class="no">2</div><h3>Yupqa kesimli KT va sabab</h3><ul>
+<li>Bronx/arteriya nisbati &gt;1</li>
+<li>Bronx periferiyaga torayib bormaydi</li>
+<li>Plevradan 1 sm ichida bronx ko‘rinadi</li>
+<li>UQT, IgG/IgA/IgM, umumiy IgE, <i>Aspergillus</i> ga sezuvchanlik</li></ul>
+<div class="warn">Balg‘amni ekish, mikobakteriyalar bilan</div></div>
+<div class="step"><div class="no">3</div><h3>Hamma bemorga</h3><ul>
+<li>Nafas yo‘llarini tozalash mashqi kuniga 1–2 marta (kuchli tavsiya)</li>
+<li>Chidamlilik pasaygan bo‘lsa, o‘pka reabilitatsiyasi</li>
+<li>Yangi <i>Pseudomonas</i>: eradikatsiya (shartli), masalan siprofloksatsin 2 hafta</li></ul>
+<div class="warn">Seftriakson <i>Pseudomonas</i> ga ta’sir qilmaydi</div></div>
+<div class="step"><div class="no">4</div><h3>Huruj xavfi yuqori bo‘lsa</h3><ul>
+<li>Yiliga ≥2 huruj, yoki 1 huruj va og‘ir simptomlar, yoki kasalxonaga yotish</li>
+<li>Uzoq muddatli makrolid (ERS 2025: kuchli tavsiya)</li>
+<li>Masalan, azitromitsin 250 mg haftasiga 3 marta</li></ul>
+<div class="warn">Oldin nosil mikobakteriyalarni istisno qiling</div></div>
+</div>
+<div class="ev">
+<div class="node n-red"><b>25,7%</b>bemorga avval boshqa tashxis qo‘yilgan, ko‘pincha astma yoki surunkali bronxit [2]</div>
+<div class="node n-red"><b>OR 2,95</b><i>Pseudomonas</i> va o‘lim (kuzatuv tadqiqotlari meta-tahlili) [3]</div>
+<div class="node n-white"><b>0,49</b>makrolid: hurujlar nisbati, 3 RNT, 341 bemor [6]</div>
+<div class="node n-dark"><b>88% va 26%</b>BAT: makrolidga rezistentlik, azitromitsin va platsebo [7]</div>
+</div>
+<div class="src">Manbalar: [1] BTS 2019, [2] EMBARC/ELF 2024, [3] Finch 2015, [4] ERS 2025, [6] Chalmers 2019, [7] BAT 2013</div>
+</div></body></html>
