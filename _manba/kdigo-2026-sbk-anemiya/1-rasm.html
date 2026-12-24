@@ -1,0 +1,67 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,900px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,900px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px;line-height:1.35}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 18px 2px;font-weight:700}
+td{background:#fff;padding:13px 18px;vertical-align:middle}
+td:first-child{border-radius:12px 0 0 12px;font-weight:700;color:var(--deep)}
+td:last-child{border-radius:0 12px 12px 0}
+td.new{background:var(--tint)} td.same{background:#F1EEE6;color:var(--muted)}
+td.warn{background:var(--redbg)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.b-new{background:var(--emerald);color:var(--cream)} .b-same{background:#E2DED3;color:var(--muted)} .b-red{background:var(--red);color:#fff} .b-amb{background:var(--amber);color:#fff}
+.muted{color:var(--muted)}
+.node{border-radius:14px;padding:14px 18px;font-size:16px;line-height:1.38}
+.node b{display:block;font-size:17px;margin-bottom:3px}
+.n-dark{background:var(--emerald);color:var(--cream)} .n-deep{background:var(--deep);color:var(--cream)}
+.n-white{background:#fff;border:1.5px solid #BFDCCB} .n-amb{background:#fff;border:1.5px solid #EBD3A9} .n-red{background:var(--redbg);border:1.5px solid #E8C3BA}
+.tagc{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.t-g{background:#DDEFE5;color:var(--emerald)} .t-a{background:var(--amberbg);color:#8A5A14} .t-r{background:var(--redbg);color:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:14px 18px;border-radius:12px;background:#EEF2EE;font-size:15px;line-height:1.4}
+.note b{color:var(--deep)}
+.src{position:absolute;right:56px;bottom:12px;font-size:12px;color:var(--muted)}
+.arrow{stroke:var(--emerald);stroke-width:2.2;fill:none}
+</style></head>
+<body><style>:root{--H:900px}
+.top{margin-bottom:14px}
+table{border-spacing:0 6px;font-size:15px}
+td{padding:10px 15px}
+td:first-child{width:210px}
+td.old{width:360px}
+.g{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.ev{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.ev .node{font-size:14px}
+.ev .node b{font-size:22px;font-family:"DM Serif Display",serif;font-weight:400;margin-bottom:3px}
+.src{position:static;text-align:right;margin-top:10px}
+</style>
+<div class="fig"><div class="top"><h1>SBK da anemiya:<br><em>KDIGO 2012 va KDIGO 2026</em></h1><div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div></div>
+<table>
+<tr><th>Mavzu</th><th>KDIGO 2012</th><th>KDIGO 2026</th></tr>
+<tr><td>Anemiya ta’rifi</td><td class="same old">Hb &lt;130 g/l (erkak), &lt;120 g/l (ayol)</td><td class="same"><span class="badge b-same">QOLDI</span>O‘sha chegaralar</td></tr>
+<tr><td>Hb tekshiruvi</td><td class="same old">G3 yiliga, G4–G5 yiliga 2 marta, dializda 3 oyda</td><td class="same"><span class="badge b-same">QOLDI</span>Shu oraliqlar + simptom bo‘lsa</td></tr>
+<tr><td>Atamalar</td><td class="same old">Mutlaq va funksional temir tanqisligi</td><td class="new"><span class="badge b-new">YANGI</span>Tizimli temir tanqisligi; temir bilan cheklangan eritropoez</td></tr>
+<tr><td>Temir boshlash: dializsiz va PD</td><td class="same old">Ferritin ≤500 ng/ml va TSAT ≤30% <span class="g">(2C)</span></td><td class="new"><span class="badge b-new">YANGI</span>Ferritin &lt;100 ng/ml va TSAT &lt;40%, yoki ferritin 100–300 va TSAT &lt;25% <span class="g">(2D)</span></td></tr>
+<tr><td>Temir boshlash: gemodializ</td><td class="same old">Ferritin ≤500 ng/ml va TSAT ≤30% <span class="g">(2C)</span></td><td><span class="badge b-same">QOLDI</span>Shu chegara <span class="g">(2D)</span>, tomir ichiga, proaktiv</td></tr>
+<tr><td>Temirni to‘xtatish</td><td class="same old">Ferritin doimiy ≥500 ng/ml bo‘lsa berilmaydi</td><td class="new"><span class="badge b-new">YANGI</span>Ferritin &gt;700 ng/ml yoki TSAT ≥40%</td></tr>
+<tr><td>ESA boshlash: dializ</td><td class="same old">Hb 90–100 g/l <span class="g">(2B)</span></td><td class="same"><span class="badge b-same">QOLDI</span>Hb ≤90–100 g/l <span class="g">(2D)</span></td></tr>
+<tr><td>ESA bilan maqsad</td><td class="same old">Odatda &gt;115 emas <span class="g">(2C)</span>; qasddan &gt;130 emas <span class="g">(1A)</span></td><td class="new"><span class="badge b-new">YANGI</span>Hb &lt;115 g/l <span class="g">(1D, yagona kuchli tavsiya)</span></td></tr>
+<tr><td>HIF-PHI</td><td class="same old">Ko‘rib chiqilmagan</td><td class="new"><span class="badge b-new">YANGI</span>Birinchi qator ESA <span class="g">(2D)</span>; HIF-PHI alohida holatlarda</td></tr>
+<tr><td>Qon quyish</td><td class="same old">Darajali tavsiyalar</td><td class="new"><span class="badge b-new">YANGI</span>Hb raqamiga emas, simptomlarga qarab</td></tr>
+</table>
+<div class="ev">
+<div class="node n-white"><b>HR 0,85</b>PIVOTAL: proaktiv v/i temir, o‘lim va yurak-qon tomir hodisalari [4]</div>
+<div class="node n-red"><b>HR 1,92</b>TREAT: darbepoetin (Hb ≈130 g/l) va insult [6]</div>
+<div class="node n-dark"><b>Tavsiya darajasi</b>1: kuchli, 2: shartli tavsiya; A: yuqori, D: juda past dalil ishonchliligi</div>
+</div>
+<div class="src">Manbalar: [1] KDIGO 2026, [2] KDIGO 2012, [4] PIVOTAL, [6] TREAT. PD: peritoneal dializ; TSAT: transferrinning temir bilan to‘yinishi; ESA: eritropoezni stimullovchi dori</div>
+</div></body></html>
