@@ -1,0 +1,73 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC;--H:855px}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:38px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pane h2{font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--emerald);font-weight:700;margin-bottom:12px}
+.feat{background:#fff;border:1.5px solid #E3DED2;border-radius:12px;padding:11px 15px;margin-bottom:9px}
+.feat .lbl{font-weight:700;color:var(--deep);font-size:16px;margin-bottom:5px}
+.opt{display:flex;justify-content:space-between;font-size:14.5px;line-height:1.5;color:var(--ink)}
+.opt .p{font-weight:700;font-variant-numeric:tabular-nums;color:var(--emerald);margin-left:10px}
+.tr{display:grid;grid-template-columns:118px 1fr;gap:12px;background:#fff;border-radius:12px;margin-bottom:9px;overflow:hidden;border:1.5px solid #E3DED2}
+.tr .cap{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:10px 6px}
+.tr .cap b{font-family:"DM Serif Display",serif;font-size:23px;line-height:1}
+.tr .cap span{font-size:12px;margin-top:3px;opacity:.9}
+.tr .body{padding:10px 14px 10px 2px;font-size:14.5px;line-height:1.45}
+.tr .body .big{font-weight:700;color:var(--deep);font-size:15.5px}
+.tr1 .cap{background:#8CA79A}.tr2 .cap{background:var(--mint);color:var(--deep)}.tr3 .cap{background:var(--green)}.tr4 .cap{background:var(--amber)}.tr5 .cap{background:var(--red)}
+.note{position:absolute;left:56px;right:56px;bottom:40px;padding:13px 18px;border-radius:12px;background:var(--tint);font-size:15px;line-height:1.4;color:var(--ink)}
+.note b{color:var(--emerald)}
+.src{position:absolute;right:56px;bottom:14px;font-size:12px;color:var(--muted)}
+</style></head><body>
+<div class="fig">
+  <div class="top">
+    <h1>Qalqonsimon bez tuguni:<br><em>ACR TI-RADS ni o‘qish</em></h1>
+    <div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div>
+  </div>
+  <div class="cols">
+    <div class="pane">
+      <h2>1. Xususiyatlar va ballar</h2>
+      <div class="feat"><div class="lbl">Tarkib</div>
+        <div class="opt"><span>Kistoz / spongiform</span><span class="p">0</span></div>
+        <div class="opt"><span>Aralash (kist + qattiq)</span><span class="p">1</span></div>
+        <div class="opt"><span>Qattiq</span><span class="p">2</span></div></div>
+      <div class="feat"><div class="lbl">Exogenlik</div>
+        <div class="opt"><span>Anexogen</span><span class="p">0</span></div>
+        <div class="opt"><span>Giper- / izoexogen</span><span class="p">1</span></div>
+        <div class="opt"><span>Gipoexogen</span><span class="p">2</span></div>
+        <div class="opt"><span>Juda gipoexogen</span><span class="p">3</span></div></div>
+      <div class="feat"><div class="lbl">Shakl</div>
+        <div class="opt"><span>Enidan keng</span><span class="p">0</span></div>
+        <div class="opt"><span>Bo‘yidan baland</span><span class="p">3</span></div></div>
+      <div class="feat"><div class="lbl">Chekka</div>
+        <div class="opt"><span>Silliq / noaniq</span><span class="p">0</span></div>
+        <div class="opt"><span>Bo‘lakli / notekis</span><span class="p">2</span></div>
+        <div class="opt"><span>Bezdan tashqariga o‘sish</span><span class="p">3</span></div></div>
+      <div class="feat"><div class="lbl">Exogen o‘choqlar (hammasini qo‘shing)</div>
+        <div class="opt"><span>Yo‘q / «kometa dumi»</span><span class="p">0</span></div>
+        <div class="opt"><span>Makrokalsinat</span><span class="p">1</span></div>
+        <div class="opt"><span>Chekka kalsinat</span><span class="p">2</span></div>
+        <div class="opt"><span>Nuqtali exogen o‘choq</span><span class="p">3</span></div></div>
+    </div>
+    <div class="pane">
+      <h2>2. Ballar yig‘indisi → daraja va qaror</h2>
+      <div class="tr tr1"><div class="cap"><b>TR1</b><span>0 ball</span></div><div class="body"><span class="big">Xavfsiz.</span> Punksiya yo‘q.</div></div>
+      <div class="tr tr2"><div class="cap"><b>TR2</b><span>2 ball</span></div><div class="body"><span class="big">Shubhali emas.</span> Punksiya yo‘q.</div></div>
+      <div class="tr tr3"><div class="cap"><b>TR3</b><span>3 ball</span></div><div class="body"><span class="big">Yengil shubhali.</span> Punksiya ≥ 2,5 sm · kuzatuv ≥ 1,5 sm</div></div>
+      <div class="tr tr4"><div class="cap"><b>TR4</b><span>4–6 ball</span></div><div class="body"><span class="big">O‘rtacha shubhali.</span> Punksiya ≥ 1,5 sm · kuzatuv ≥ 1 sm</div></div>
+      <div class="tr tr5"><div class="cap"><b>TR5</b><span>≥ 7 ball</span></div><div class="body"><span class="big">Yuqori shubhali.</span> Punksiya ≥ 1 sm · kuzatuv ≥ 0,5 sm</div></div>
+      <div class="note" style="position:static;margin-top:14px;left:auto;right:auto;bottom:auto"><b>Tartib:</b> har to‘rt guruhdan bittadan, oxirgi guruhdan hammasini tanlang → ballarni qo‘shing → TR darajasi. O‘lcham eng katta diametri bo‘yicha.</div>
+    </div>
+  </div>
+  <div class="src">Manba: [1] (ACR TI-RADS, Tessler 2017).</div>
+</div>
+</body></html>
