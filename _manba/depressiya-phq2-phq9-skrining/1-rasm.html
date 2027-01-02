@@ -1,0 +1,62 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><base href="file:///home/claude/maqolamed-rasmlar/_shablon/">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{--emerald:#1B5E3F;--deep:#0D3122;--cream:#FAF7F0;--mint:#7FC9A0;--green:#4CAF7D;--ink:#17322A;--muted:#5C6F66;--amber:#C98A2E;--amberbg:#FBF1E1;--red:#B5513F;--redbg:#F8E7E2;--tint:#E6F3EC}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:var(--H,980px);background:var(--cream);overflow:hidden}
+.fig{position:relative;width:1280px;height:var(--H,980px);padding:44px 56px;font-family:"Inter",sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:38px;line-height:1.05;color:var(--deep)}
+h1 em{font-style:normal;color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--emerald)}
+.brand img{height:34px}.brand b{color:var(--green);font-weight:700}
+.stepbox{background:#fff;border:2px solid var(--emerald);border-radius:14px;padding:15px 20px}
+.stepbox .q{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--emerald)}
+.stepbox .t{font-size:21px;font-weight:700;color:var(--deep);margin-top:2px}
+.stepbox .d{font-size:15px;color:var(--muted);margin-top:3px}
+.start{background:var(--emerald);color:var(--cream)}
+.start .t{color:var(--cream)}.start .d{color:rgba(250,247,240,.82)}
+.arrowrow{text-align:center;color:var(--emerald);font-size:20px;line-height:1;margin:7px 0}
+.branch{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:9px}
+.out{border-radius:13px;padding:14px 18px;font-size:15.5px;line-height:1.38}
+.out b{display:block;font-size:16.5px;margin-bottom:3px}
+.ok{background:#fff;border:1.5px solid #BFDCCB}.ok b{color:var(--emerald)}
+.go{background:var(--amberbg);border:1.5px solid #EBD3A9}.go b{color:#8A5A14}
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+.red{background:var(--redbg);border:1.5px solid #E8C3BA}.red b{color:var(--red)}
+.src{margin-top:16px;text-align:right;font-size:12.5px;color:var(--muted)}
+</style></head><body><style>:root{--H:700px}</style>
+<div class="fig">
+  <div class="top">
+    <h1>Depressiya skriningi:<br><em>PHQ-2 dan PHQ-9 gacha</em></h1>
+    <div class="brand"><img src="icon.png" alt=""><span>Maqola<b>Med</b></span></div>
+  </div>
+
+  <div class="stepbox start">
+    <div class="q" style="color:var(--mint)">1-qadam</div>
+    <div class="t">PHQ-2 — ikki savol (kayfiyat, qiziqish), 0–6 ball</div>
+    <div class="d">So‘nggi 2 haftada: tushkun kayfiyat va qiziqish yo‘qolishi. Har biri 0–3 ball.</div>
+  </div>
+
+  <div class="branch">
+    <div class="out ok"><b>Ball 3 dan kam → manfiy</b>Depressiya ehtimoli past. Boshqa sabablarni ko‘rib chiqing; zarur bo‘lsa keyinroq qayta baholang.</div>
+    <div class="out go"><b>Ball 3 yoki undan yuqori → musbat</b>Sezgirlik <span class="num">83%</span>, xoslik <span class="num">92%</span>. PHQ-9 ni to‘ldiring.</div>
+  </div>
+
+  <div class="arrowrow">▼</div>
+
+  <div class="stepbox">
+    <div class="q">2-qadam</div>
+    <div class="t">PHQ-9 — to‘qqiz savol, 0–27 ball</div>
+    <div class="d">DSM depressiya mezonlari bo‘yicha 9 belgi, har biri 0–3 ball.</div>
+  </div>
+
+  <div class="branch">
+    <div class="out go"><b>Ball 10 yoki undan yuqori</b>Katta depressiya ehtimoli yuqori (sezgirlik <span class="num">0,88</span>, xoslik <span class="num">0,85</span>). Klinik suhbatda DSM bilan tasdiqlang.</div>
+    <div class="out red"><b>9-savol musbat (o‘z joniga qasd fikri)</b>Umumiy balldan qat’i nazar: darhol ochiq suhbatda xavfni baholang, bemorni yolg‘iz qoldirmang, zarurat bo‘lsa yo‘naltiring.</div>
+  </div>
+
+  <div class="src">Manbalar: [1]–[4]. PHQ-9 ball bandlari — 2-rasmda.</div>
+</div>
+</body></html>
